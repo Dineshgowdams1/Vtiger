@@ -21,7 +21,7 @@ public class TC_001 extends BaseClass {
 		hp.clickOnLeadsMeanu();
 		LeadsPage lp = new LeadsPage(driver);
 		lp.clickOnCreateNewLeadsIcon();
-		Assert.fail();
+		//Assert.fail();
 		String fname = eutil.getDataFromExcel("Leads", 1, 1);
 		String lname = eutil.getDataFromExcel("Leads", 1, 2);
 		String company = eutil.getDataFromExcel("Leads", 1, 3);
